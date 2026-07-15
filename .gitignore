@@ -1,0 +1,6 @@
+# Packet Tracer autosaves & temps
+*.tmp
+*.bak
+# OS
+.DS_Store
+Thumbs.db
